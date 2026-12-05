@@ -268,6 +268,8 @@ describe('공개 쇼핑·통화 노출 억제', () => {
       ['footer', 'inject_props'],
       ['mobile_header_left', 'replace'],
       ['desktop_header', 'inject_props'],
+      ['main_content_area', 'prepend_child'],
+      ['main_content_area', 'append_child'],
       ['header_currency_inject_anchor', 'replace'],
       ['mobile_nav_drawer', 'append_child'],
     ]);

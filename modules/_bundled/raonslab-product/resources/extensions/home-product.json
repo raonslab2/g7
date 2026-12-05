@@ -7,6 +7,18 @@
       "position": "replace",
       "components": [
         {
+          "id": "g7_home_content",
+          "type": "composite",
+          "name": "HtmlContent",
+          "if": "{{g7_home?.data?.slug}}",
+          "props": {
+            "content": "{{g7_home?.data?.content ?? ''}}",
+            "isHtml": true,
+            "className": "g7-native-home",
+            "data-g7-home": "true"
+          }
+        },
+        {
           "id": "raon_home",
           "type": "basic",
           "name": "Div",
@@ -2134,9 +2146,24 @@
                 }
               ]
             }
-          ]
+          ],
+          "if": "{{!g7_home?.data?.slug}}"
         }
       ]
+    }
+  ],
+  "data_sources": [
+    {
+      "id": "g7_home",
+      "type": "api",
+      "endpoint": "/api/modules/sirsoft-page/pages/g7-home",
+      "method": "GET",
+      "auto_fetch": true,
+      "auth_mode": "optional",
+      "loading_strategy": "blocking",
+      "fallback": {
+        "data": null
+      }
     }
   ]
 }

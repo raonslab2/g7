@@ -912,6 +912,437 @@
       }
     },
     {
+      "target_id": "main_content_area",
+      "position": "prepend_child",
+      "components": [
+        {
+          "type": "basic",
+          "name": "Div",
+          "props": {
+            "className": "g7-header",
+            "role": "banner"
+          },
+          "children": [
+            {
+              "type": "basic",
+              "name": "Div",
+              "props": {
+                "className": "g7-shell g7-header-inner"
+              },
+              "children": [
+                {
+                  "type": "basic",
+                  "name": "A",
+                  "props": {
+                    "className": "g7-brand",
+                    "href": "/"
+                  },
+                  "children": [
+                    {
+                      "type": "basic",
+                      "name": "Span",
+                      "props": {
+                        "className": "g7-brand-mark"
+                      },
+                      "text": "G7"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "Span",
+                      "props": {
+                        "className": ""
+                      },
+                      "text": "Gnuboard7"
+                    }
+                  ]
+                },
+                {
+                  "type": "basic",
+                  "name": "Nav",
+                  "props": {
+                    "className": "g7-desktop-nav",
+                    "aria-label": "$t:raonslab-product.website.navigation"
+                  },
+                  "children": [
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "/page/g7-product"
+                      },
+                      "text": "$t:raonslab-product.website.product"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "/page/g7-solutions"
+                      },
+                      "text": "$t:raonslab-product.website.solutions"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "/page/g7-start"
+                      },
+                      "text": "$t:raonslab-product.website.start"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "/page/g7-developers"
+                      },
+                      "text": "$t:raonslab-product.website.developers"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "/page/g7-support"
+                      },
+                      "text": "$t:raonslab-product.website.support"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "/page/g7-business"
+                      },
+                      "text": "$t:raonslab-product.website.business"
+                    }
+                  ]
+                },
+                {
+                  "type": "basic",
+                  "name": "Div",
+                  "props": {
+                    "className": "g7-utilities"
+                  },
+                  "children": [
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "?locale=ko",
+                        "data-g7-locale": "ko"
+                      },
+                      "text": "KO"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "?locale=en",
+                        "data-g7-locale": "en"
+                      },
+                      "text": "EN"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "g7-desktop-utility",
+                        "href": "https://github.com/raonslab2/g7"
+                      },
+                      "text": "GitHub"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "g7-button g7-desktop-utility",
+                        "href": "/page/g7-start"
+                      },
+                      "text": "$t:raonslab-product.website.start"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "Button",
+                      "props": {
+                        "className": "g7-menu-toggle",
+                        "type": "button",
+                        "data-g7-menu-toggle": "true",
+                        "aria-expanded": "false",
+                        "aria-controls": "g7-mobile-menu"
+                      },
+                      "text": "$t:raonslab-product.website.menu"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "basic",
+              "name": "Nav",
+              "props": {
+                "className": "g7-mobile-menu",
+                "id": "g7-mobile-menu",
+                "hidden": true,
+                "aria-label": "$t:raonslab-product.website.navigation"
+              },
+              "children": [
+                {
+                  "type": "basic",
+                  "name": "A",
+                  "props": {
+                    "className": "",
+                    "href": "/page/g7-product"
+                  },
+                  "text": "$t:raonslab-product.website.product"
+                },
+                {
+                  "type": "basic",
+                  "name": "A",
+                  "props": {
+                    "className": "",
+                    "href": "/page/g7-solutions"
+                  },
+                  "text": "$t:raonslab-product.website.solutions"
+                },
+                {
+                  "type": "basic",
+                  "name": "A",
+                  "props": {
+                    "className": "",
+                    "href": "/page/g7-start"
+                  },
+                  "text": "$t:raonslab-product.website.start"
+                },
+                {
+                  "type": "basic",
+                  "name": "A",
+                  "props": {
+                    "className": "",
+                    "href": "/page/g7-developers"
+                  },
+                  "text": "$t:raonslab-product.website.developers"
+                },
+                {
+                  "type": "basic",
+                  "name": "A",
+                  "props": {
+                    "className": "",
+                    "href": "/page/g7-support"
+                  },
+                  "text": "$t:raonslab-product.website.support"
+                },
+                {
+                  "type": "basic",
+                  "name": "A",
+                  "props": {
+                    "className": "",
+                    "href": "/page/g7-business"
+                  },
+                  "text": "$t:raonslab-product.website.business"
+                },
+                {
+                  "type": "basic",
+                  "name": "A",
+                  "props": {
+                    "className": "",
+                    "href": "https://github.com/raonslab2/g7"
+                  },
+                  "text": "GitHub"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "target_id": "main_content_area",
+      "position": "append_child",
+      "components": [
+        {
+          "type": "basic",
+          "name": "Div",
+          "props": {
+            "className": "g7-footer",
+            "role": "contentinfo"
+          },
+          "children": [
+            {
+              "type": "basic",
+              "name": "Div",
+              "props": {
+                "className": "g7-shell"
+              },
+              "children": [
+                {
+                  "type": "basic",
+                  "name": "Span",
+                  "props": {
+                    "className": "g7-brand-mark"
+                  },
+                  "text": "G7 · Gnuboard7"
+                },
+                {
+                  "type": "basic",
+                  "name": "P",
+                  "props": {
+                    "className": ""
+                  },
+                  "text": "$t:raonslab-product.website.tagline"
+                },
+                {
+                  "type": "basic",
+                  "name": "Nav",
+                  "props": {
+                    "className": "g7-footer-links"
+                  },
+                  "children": [
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "/page/g7-product"
+                      },
+                      "text": "$t:raonslab-product.website.product"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "/page/g7-solutions"
+                      },
+                      "text": "$t:raonslab-product.website.solutions"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "/page/g7-start"
+                      },
+                      "text": "$t:raonslab-product.website.start"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "/page/g7-developers"
+                      },
+                      "text": "$t:raonslab-product.website.developers"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "/page/g7-support"
+                      },
+                      "text": "$t:raonslab-product.website.support"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "/page/g7-business"
+                      },
+                      "text": "$t:raonslab-product.website.business"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "https://github.com/raonslab2/g7"
+                      },
+                      "text": "GitHub"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "href": "/boards"
+                      },
+                      "text": "$t:raonslab-product.website.boards"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "href": "/login"
+                      },
+                      "text": "$t:raonslab-product.website.login"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "href": "/ai"
+                      },
+                      "text": "$t:raonslab-product.website.workspace"
+                    }
+                  ]
+                },
+                {
+                  "type": "basic",
+                  "name": "Div",
+                  "props": {
+                    "className": "g7-footer-links"
+                  },
+                  "children": [
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "https://github.com/raonslab2/g7/blob/main/LICENSE"
+                      },
+                      "text": "MIT License"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "/page/privacy"
+                      },
+                      "text": "$t:raonslab-product.website.privacy"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "/page/terms"
+                      },
+                      "text": "$t:raonslab-product.website.terms"
+                    },
+                    {
+                      "type": "basic",
+                      "name": "A",
+                      "props": {
+                        "className": "",
+                        "href": "https://github.com/gnuboard/g7"
+                      },
+                      "text": "Powered by 그누보드7"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "target_id": "header_currency_inject_anchor",
       "position": "replace",
       "components": [

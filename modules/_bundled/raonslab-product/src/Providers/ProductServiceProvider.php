@@ -22,6 +22,7 @@ class ProductServiceProvider extends BaseModuleServiceProvider
 
     protected array $commands = [
         BootstrapNativePagesCommand::class,
+        \Modules\Raonslab\Product\Console\Commands\BootstrapHomepageCommand::class,
         RemediateInfoPagesCommand::class,
         SeedQaContentCommand::class,
         ConsultationReadinessCommand::class,

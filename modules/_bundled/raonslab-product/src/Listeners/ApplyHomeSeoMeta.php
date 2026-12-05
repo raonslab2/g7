@@ -51,6 +51,15 @@ class ApplyHomeSeoMeta implements HookListenerInterface
         $locale = ($hookMeta['locale'] ?? 'ko') === 'en' ? 'en' : 'ko';
         $localized = $this->pageMeta()['home'][$locale] ?? null;
 
+        // Native Page가 게시된 환경에서는 관리자 편집 SEO를 그대로 사용합니다.
+        if (class_exists(\Modules\Sirsoft\Page\Services\PageService::class)) {
+            $page = app(\Modules\Sirsoft\Page\Services\PageService::class)->getPublishedPageBySlug('g7-home');
+            if ($page) {
+                $localized = $page->seo_meta ?? [];
+                $localized['title'] = $localized['title'] ?? $page->getLocalizedTitle($locale);
+            }
+        }
+
         if (! is_array($localized)) {
             return $meta;
         }

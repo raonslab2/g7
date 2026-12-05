@@ -1,3 +1,5 @@
+import '../css/marketing.css';
+import { installMarketingSite, syncMarketingSite } from './marketingSite';
 import '../css/main.css';
 import { shouldApplyDarkDefault } from './theme';
 import { syncConsultationIslands } from './consultationForm';
@@ -58,6 +60,7 @@ function queueHomeSync(): void {
     syncHomePage();
     syncConsultationIslands();
     syncProductNav();
+    syncMarketingSite();
   });
 }
 
@@ -77,3 +80,5 @@ if (document.readyState === 'loading') {
 
 hideCommerceEntryPoints();
 queueHomeSync();
+
+installMarketingSite();

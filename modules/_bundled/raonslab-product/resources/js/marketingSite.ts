@@ -1,0 +1,51 @@
+/** Native Page 콘텐츠와 공식 레이아웃 확장으로 구성한 G7 홍보 화면의 공통 동작. */
+export function syncMarketingSite(): void {
+  const active = Boolean(document.querySelector('.g7-site')) &&
+    (location.pathname === '/' || /^\/page\/g7-(home|product|solutions|start|developers|support|business)\/?$/.test(location.pathname));
+  document.body.classList.toggle('g7-marketing', active);
+  if (active) {
+    const heading = document.querySelector('.g7-site h1')?.textContent?.trim();
+    if (heading && document.title !== `${heading} | G7`) document.title = `${heading} | G7`;
+  }
+  document.querySelectorAll<HTMLAnchorElement>('.g7-header a[href]').forEach((link) => {
+    const current = new URL(link.href).pathname === location.pathname;
+    if (current) link.setAttribute('aria-current', 'page');
+    else link.removeAttribute('aria-current');
+  });
+}
+
+export function installMarketingSite(): void {
+  function closeMenu(restoreFocus = false): void {
+    const trigger = document.querySelector<HTMLButtonElement>('[data-g7-menu-toggle]');
+    const menu = document.getElementById('g7-mobile-menu');
+    if (trigger) trigger.setAttribute('aria-expanded', 'false');
+    if (menu) menu.hidden = true;
+    if (restoreFocus) trigger?.focus();
+  }
+  document.addEventListener('click', (event) => {
+    const target = event.target;
+    if (!(target instanceof Element)) return;
+    const language = target.closest<HTMLElement>('[data-g7-locale]');
+    if (language) {
+      const core = (window as unknown as { G7Core?: { locale?: { change?: (locale: string) => Promise<void> } } }).G7Core;
+      if (core?.locale?.change) {
+        event.preventDefault();
+        void core.locale.change(language.dataset.g7Locale ?? 'ko');
+      }
+      return;
+    }
+    const trigger = target.closest<HTMLElement>('[data-g7-menu-toggle]');
+    if (trigger) {
+      const open = trigger.getAttribute('aria-expanded') !== 'true';
+      trigger.setAttribute('aria-expanded', String(open));
+      const menu = document.getElementById('g7-mobile-menu');
+      if (menu) menu.hidden = !open;
+    } else if (!target.closest('.g7-header') || target.closest('a')) closeMenu();
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') closeMenu(true);
+  });
+  window.addEventListener('popstate', () => closeMenu());
+  window.matchMedia('(min-width: 1100px)').addEventListener('change', () => closeMenu());
+  syncMarketingSite();
+}

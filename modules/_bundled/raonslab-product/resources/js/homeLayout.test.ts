@@ -22,7 +22,7 @@ function walk(node: Node, visit: (n: Node) => void): void {
 /** 검증된 RAON Hub 사례 섹션 주소. */
 const CASE_HREF = '#rh-case';
 
-const home: Node = layout.injections[0].components[0];
+const home: Node = layout.injections[0].components.find((node: Node) => node.id === 'raon_home');
 const nodes: Node[] = [];
 walk(home, (n) => nodes.push(n));
 
