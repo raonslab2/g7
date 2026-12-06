@@ -81,3 +81,93 @@ body.g7-marketing{--g7-brand:#3156d9;--g7-navy:#10213e;--g7-ink:#16243c;--g7-mut
 .g7-marketing .g7-home-hero .g7-lede{color:var(--g7-mist)!important}
 
 .g7-brand .g7-brand-mark,.g7-footer .g7-brand-mark{font-size:32px;font-weight:900;color:var(--g7-brand)}
+
+/* RAON AI Solutions V0.5 — native Page content and existing module chrome. */
+.g7-brand-copy{display:flex;flex-direction:column;gap:0}
+.g7-brand-copy>span{font-size:14px}
+.g7-brand-copy>small{font-size:11px;font-weight:400;color:var(--g7-muted)}
+.g7-portal h1{letter-spacing:0;line-height:1.33!important}
+.g7-portal h2{font-size:32px!important;line-height:1.375!important}
+.g7-portal .g7-kicker{font-size:13px;line-height:20px}
+.g7-portal .g7-grid{gap:24px}
+.g7-portal-hero .g7-grid{grid-template-columns:minmax(0,536fr) minmax(0,592fr);gap:88px}
+.g7-portal-message{display:flex;flex-direction:column;gap:24px;min-width:0}
+.g7-portal-message .g7-actions,.g7-portal-message .g7-lede{margin:0!important}
+.g7-portal-message .g7-actions{align-items:center;gap:24px}
+.g7-portal a:not(.g7-button){color:var(--g7-brand);text-decoration:none}
+.g7-portal a:hover{text-decoration:underline}
+.g7-portal-visual{margin:0;border:1px solid var(--g7-line);border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 1px 4px #10213e12}
+.g7-portal-image{position:relative;overflow:hidden;background:var(--g7-navy)}
+.g7-portal-image img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin:0!important}
+.g7-image-badge,.g7-image-top,.g7-image-bottom{position:absolute;color:#fff;z-index:1}
+.g7-image-badge{top:16px;left:20px;border-radius:8px;background:#10213ee8;padding:4px 12px;font-size:13px;font-weight:700}
+.g7-image-top{top:24px;right:24px;font-size:10px}
+.g7-image-bottom{bottom:16px;left:20px;font-size:9px}
+.g7-portal-visual .g7-image-badge{background:transparent;top:20px;left:24px;padding:0;font-size:16px}
+.g7-portal-visual figcaption{padding:20px 24px;display:flex;flex-direction:column;gap:8px}
+.g7-portal-visual figcaption h3{font-size:20px!important}
+.g7-portal-visual figcaption>div{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:13px;color:var(--g7-muted)}
+.g7-portal-visual small{font-size:10px}
+.g7-portal-card{overflow:hidden;border:1px solid var(--g7-line);border-radius:16px;background:#fff;min-width:0}
+.g7-portal-card .g7-portal-image img{height:230px;aspect-ratio:auto}
+.g7-portal-copy{display:flex;flex-direction:column;gap:8px;padding:20px}
+.g7-portal-copy h3{font-size:22px!important;line-height:1.5!important}
+.g7-portal-copy a{font-size:15px;font-weight:700}
+.g7-platform-row{display:flex;align-items:center;justify-content:space-between;gap:24px}
+.g7-platform-row>div{display:flex;flex-direction:column;gap:12px}
+.g7-platform-row>div>p:last-child{font-size:15px;color:var(--g7-muted)}
+.g7-platform-row>.g7-button{flex-shrink:0}
+.g7-portal-footer{background:#fff;color:var(--g7-ink);padding:32px 0}
+.g7-footer-row{display:flex;justify-content:space-between;gap:16px;font-size:15px}
+.g7-footer-row>span:last-child{font-size:12px;color:var(--g7-muted)}
+.g7-portal-footer p,.g7-portal-footer .g7-footer-links a{font-size:12px;color:var(--g7-muted)}
+.g7-portal-back{font-size:14px;margin-bottom:8px}
+.g7-design-section{padding-top:0}
+.g7-design-overview{padding:24px;background:var(--g7-paper);border:1px solid var(--g7-line);border-radius:24px}
+.g7-design-label{font-size:15px;margin-bottom:16px!important}
+.g7-design-grid{display:grid;grid-template-columns:minmax(0,700fr) minmax(0,444fr);grid-template-rows:auto auto;gap:16px 24px}
+.g7-design-grid figure{margin:0;padding:16px;border-radius:12px;overflow:hidden;display:flex;flex-direction:column;gap:12px;min-width:0}
+.g7-design-grid figcaption{font-size:15px}
+.g7-design-grid img{width:100%;height:auto;display:block;object-fit:contain;margin:0!important}
+.g7-design-schematic{grid-column:2;grid-row:1;background:white}
+.g7-design-pcb{grid-column:1;grid-row:1/3;background:var(--g7-navy);color:white}
+.g7-design-board{grid-column:2;grid-row:2;align-items:center}
+.g7-design-board img{max-width:342px}
+.g7-design-advice{padding:16px;background:#e8efff;border-radius:12px;margin-top:16px;font-size:15px;color:var(--g7-muted)}
+.g7-design-advice p:first-child{color:var(--g7-brand)}
+.g7-portal .g7-design-provenance{font-size:12px!important;color:var(--g7-muted);margin-top:16px!important}
+.g7-design-benefits h3{margin:12px 0!important}
+.g7-design-benefits>div>p:last-child{font-size:15px;color:var(--g7-muted)}
+.g7-login-note{display:block;color:var(--g7-mist);font-size:12px;margin-top:16px}
+.g7-intro-panel{max-width:640px;margin:0 auto;padding:24px;border:1px solid var(--g7-line);border-radius:24px;display:flex;flex-direction:column;gap:24px}
+.g7-intro-top{display:flex;justify-content:space-between;gap:16px}
+.g7-intro-panel h1,.g7-intro-panel h2{font-size:26px!important;line-height:1.4!important}
+.g7-intro-panel>p{font-size:15px;color:var(--g7-muted)}
+.g7-intro-panel .g7-portal-image img{height:230px;aspect-ratio:auto}
+.g7-coming{align-self:flex-start;color:var(--g7-brand);background:#e8efff;padding:4px 12px;border-radius:8px;font-size:12px}
+@media(max-width:1099px){.g7-portal-hero .g7-grid{gap:32px}.g7-portal h1{font-size:36px!important}}
+@media(max-width:767px){
+ .g7-brand-copy>span{font-size:12px}.g7-brand-copy>small{font-size:9px}
+ .g7-portal-hero .g7-grid{grid-template-columns:1fr;gap:24px}
+ .g7-portal h1{font-size:32px!important;line-height:1.35!important}.g7-portal h2{font-size:24px!important}
+ .g7-portal-message{gap:16px}.g7-portal-message .g7-lede{font-size:15px}
+ .g7-portal .g7-kicker{font-size:11px}.g7-portal .g7-grid{gap:24px}
+ .g7-portal-visual{border-radius:20px}.g7-portal-visual figcaption{padding:16px}
+ .g7-portal-visual figcaption h3{font-size:17px!important}.g7-portal-visual figcaption>div{font-size:11px}
+ .g7-portal-visual .g7-image-badge{font-size:14px;top:16px;left:16px}.g7-image-top{top:18px;right:16px;font-size:8px}
+ .g7-portal-card .g7-portal-image img{height:auto;aspect-ratio:3/2}
+ .g7-portal-copy h3{font-size:22px!important}
+ .g7-platform-row{align-items:flex-start;flex-direction:column}
+ .g7-footer-row{align-items:flex-start;flex-direction:column;gap:8px}
+ .g7-design-overview{padding:0;border:0;background:none}.g7-design-label{display:none}
+ .g7-design-grid{display:flex;flex-direction:column;gap:16px}.g7-design-grid figure{padding:16px;border:1px solid var(--g7-line)}
+ .g7-design-grid figcaption{font-size:14px}.g7-design-board{background:var(--g7-paper)}
+ .g7-design-benefits{display:none}.g7-design-advice{font-size:13px}
+ .g7-intro-section .g7-shell{width:calc(100% - 32px)}.g7-intro-panel{padding:20px;border-radius:20px}
+ .g7-intro-panel .g7-portal-image img{height:auto;aspect-ratio:3/2}
+}
+.g7-marketing #main_content>div:has(.g7-site){padding:0!important;max-width:none!important}
+.g7-brand-copy .g7-brand-tagline{font-size:11px;font-weight:400;color:var(--g7-muted)}
+.g7-portal-message .g7-lede{color:var(--g7-muted)}
+.g7-portal-all-mobile{display:none}
+@media(max-width:767px){.g7-brand-copy .g7-brand-tagline{font-size:9px}.g7-portal-message .g7-portal-all{display:none}.g7-portal-all-mobile{display:block;font-size:14px}.g7-portal-hero .g7-grid{row-gap:16px}}

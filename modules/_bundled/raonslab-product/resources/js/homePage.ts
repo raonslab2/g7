@@ -104,7 +104,7 @@ export function resolveModuleAssetUrl(asset: AssetApi | undefined, path: string)
 
 export function hydrateModuleImages(root: ParentNode = document): void {
   const asset = (window as unknown as { G7Core?: { asset?: AssetApi } }).G7Core?.asset;
-  root.querySelectorAll<HTMLImageElement>('.rh-home img[data-rh-asset]').forEach((img) => {
+  root.querySelectorAll<HTMLImageElement>('.rh-home img[data-rh-asset], .g7-site img[data-rh-asset]').forEach((img) => {
     const url = resolveModuleAssetUrl(asset, img.dataset.rhAsset ?? '');
     if (url && img.getAttribute('src') !== url) img.setAttribute('src', url);
     const link = img.closest<HTMLAnchorElement>('a[data-rh-asset-link]');

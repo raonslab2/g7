@@ -21,6 +21,7 @@ class ProductServiceProvider extends BaseModuleServiceProvider
     ];
 
     protected array $commands = [
+        \Modules\Raonslab\Product\Console\Commands\ApplyPortalCommand::class,
         BootstrapNativePagesCommand::class,
         \Modules\Raonslab\Product\Console\Commands\BootstrapHomepageCommand::class,
         RemediateInfoPagesCommand::class,

@@ -1,14 +1,18 @@
+import { hydrateModuleImages } from './homePage';
+
 /** Native Page 콘텐츠와 공식 레이아웃 확장으로 구성한 G7 홍보 화면의 공통 동작. */
 export function syncMarketingSite(): void {
   const active = Boolean(document.querySelector('.g7-site')) &&
-    (location.pathname === '/' || /^\/page\/g7-(home|product|solutions|start|developers|support|business)\/?$/.test(location.pathname));
+    (location.pathname === '/' || /^\/page\/g7-(home|product|solutions|start|developers|support|business|ai-hw|mobile-stock|ai-gcs)\/?$/.test(location.pathname));
   document.body.classList.toggle('g7-marketing', active);
   if (active) {
+    hydrateModuleImages();
     const heading = document.querySelector('.g7-site h1')?.textContent?.trim();
     if (heading && document.title !== `${heading} | G7`) document.title = `${heading} | G7`;
   }
   document.querySelectorAll<HTMLAnchorElement>('.g7-header a[href]').forEach((link) => {
-    const current = new URL(link.href).pathname === location.pathname;
+    const destination = new URL(link.href);
+    const current = destination.pathname === location.pathname && !destination.hash;
     if (current) link.setAttribute('aria-current', 'page');
     else link.removeAttribute('aria-current');
   });
