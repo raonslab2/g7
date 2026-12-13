@@ -1,0 +1,99 @@
+{
+  "hardware": {
+    "author": "SparkFun Electronics",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "changes": "KiCad PCB renders, schematic excerpts, video with Korean commentary and card copy by RAON. Hardware adaptations under CC BY-SA 4.0. No endorsement implied.",
+    "boards": [
+      {
+        "image": "ina2xx.webp",
+        "name": "전류",
+        "part": "INA228",
+        "title": "로봇이 멈춘 순간, 전류도 멈출까?",
+        "description": "전류 측정 회로의 출발점은 J5입니다. 입력 단자에서 15mR로 표시된 저항 R2까지 점퍼 JP3를 거치는 경로를 따라가 보세요.",
+        "question": "대기 전류를 측정하려면 어느 경로부터 확인할까요?",
+        "original": "https://github.com/sparkfun/SparkFun_Qwiic_Current_Sensor_INA2XX/tree/313d3e2c03218f00eb5fb051d5594f05c95abecf",
+        "designer": "G. McIntyre"
+      },
+      {
+        "image": "bma456.webp",
+        "name": "가속도",
+        "part": "BMA456",
+        "title": "로봇의 바퀴가 턱을 넘는 순간.",
+        "description": "바퀴가 받은 충격을 어떻게 알아챌까요? 가속도 센서의 두 인터럽트 신호 INT1과 INT2가 커넥터 J1의 3번과 4번 핀으로 이어집니다.",
+        "question": "두 인터럽트 신호가 PCB의 어디로 나오는지 짚어 주세요.",
+        "original": "https://github.com/sparkfun/SparkFun_Qwiic_BMA456_Accelerometer/tree/6611efda1503b00c725cc4604da99904b3754592",
+        "designer": "Geoff McIntyre"
+      },
+      {
+        "image": "stcc4.webp",
+        "name": "이산화탄소",
+        "part": "STCC4",
+        "title": "이산화탄소 보드에 센서가 왜 둘일까?",
+        "description": "기체 센서 옆에 온습도 센서가 보입니다. 회로도에서 STCC4와 SHT40을 잇는 두 신호선은 외부 통신선과 어떻게 다를까요?",
+        "question": "두 센서 사이 신호선과 외부 통신선을 구분해 주세요.",
+        "original": "https://github.com/sparkfun/SparkFun_CO2_Sensor_STCC4_SHT40_Qwiic/tree/836b63c8f684d57779cf0e699144ac056e0808ba",
+        "designer": "Geoff McIntyre"
+      },
+      {
+        "image": "bmv080.webp",
+        "name": "미세먼지",
+        "part": "BMV080",
+        "title": "먼지 센서의 신호, 어디서 받을까?",
+        "description": "공기질을 살피는 이동 로봇을 떠올려 보세요. 데이터는 J1에서도 읽을 수 있지만, 별도의 알림 신호 IRQ는 J2의 1번 핀으로 나옵니다.",
+        "question": "J1만 연결하면 외부로 나오지 않는 신호는 무엇인가요?",
+        "original": "https://github.com/sparkfun/SparkFun_Particulate_Matter_Sensor_Breakout_BMV080/tree/9b743ece12fa7d6a445bf179f87f604dbc85621a",
+        "designer": "Pete Lewis"
+      },
+      {
+        "image": "veml7700.webp",
+        "name": "조도",
+        "part": "VEML7700",
+        "title": "빛을 재는 보드가 스스로 빛난다면?",
+        "description": "조도 센서 옆에 빨간 상태 표시등이 있습니다. 주변 밝기를 고정하고 LED를 켰을 때와 껐을 때의 측정값을 비교하면 어떤 차이가 날까요?",
+        "question": "센서와 표시등의 위치를 짚고 비교 실험을 제안해 주세요.",
+        "original": "https://github.com/sparkfun/SparkFun_Ambient_Light_Sensor-VEML7700/tree/fcb1508b899984c2c4a1f3df43377ab22e32229c",
+        "designer": "Elias Santistevan / Paul Clark"
+      },
+      {
+        "image": "as7343.webp",
+        "name": "분광",
+        "part": "AS7343",
+        "title": "숫자 하나가 다르다. 어떤 칩을 주문할까?",
+        "description": "도면 제목은 AS7353, 부품표의 U2는 AS7343. PCB의 U2에도 AS7343이 적혀 있습니다. 발주 전 제조사 품번과 설계 의도를 한 번 더 확인하세요.",
+        "question": "도면 제목, 부품표, PCB에서 U2 품번을 대조해 주세요.",
+        "original": "https://github.com/sparkfun/SparkFun_Spectral_Sensor_Breakout_AS7343_Qwiic/tree/1fe67f31c12f14d0bf9ee33aa69fab26585cef6b",
+        "designer": "P. Lewis / N. Seidle (AS726X)"
+      }
+    ]
+  },
+  "review": {
+    "board": "AS7343",
+    "files": [
+      "drawing_title.png",
+      "component_u2.png",
+      "review-ko.mp4",
+      "review-poster.webp"
+    ],
+    "title": "AS7353",
+    "bom_u2": "AS7343",
+    "pcb_u2": "AS7343"
+  },
+  "hero": {
+    "image": "hero.webp",
+    "source": "RAON AI-generated concept for civilian drones, robots and sensors. R&D CONCEPT."
+  },
+  "sha256": {
+    "as7343.webp": "ce31d8a4663c5fa0e9a0c9c6cb6d041c1a751b124dd27c4add4b344815e8f13f",
+    "bma456.webp": "0d1411286658aacba18ab816b7e936138bab8b641f9ab60b5708eb336ddc9cf6",
+    "bmv080.webp": "7a4d44fc53284a6144fe516bcc8f42314ab680da3484f98980d998d1e7c537e2",
+    "component_u2.png": "405c331bb2b17a5114607b722b1c913cd15f3ff56d519586db86914997f8fb5c",
+    "drawing_title.png": "4c1502bd9affb401f7551288565361814cb260c3fed1d3a4b1277b5a77ed8df5",
+    "hero.webp": "f6f9f35d05601a670ada91e7b61a9d2db544c8095bb466d9c9f83b41997479e4",
+    "ina2xx.webp": "104324c5dcac8a580e30beb5cf06f9cb934d1c308c20ab951606e91f508e592a",
+    "review-ko.mp4": "3d186e447bafa8fb297607331ae3f3a32ff321e19ccdf00b3cc1fb7a65c659c9",
+    "review-poster.webp": "dd8a3b81085ebd29b938df2004b0685deaf5bdaf75f54d5cb736d85cb85ef019",
+    "stcc4.webp": "bfc14aad84e5297f28c5e8d77124bf32e5ec936471d29882615f819961f8e13e",
+    "veml7700.webp": "757ac239008f593bc9bcf15f46ff36ae1cb933a32f417352f67ce41b3e718b26"
+  }
+}

@@ -1,6 +1,7 @@
 import '../css/marketing.css';
 import { installMarketingSite, syncMarketingSite } from './marketingSite';
 import '../css/main.css';
+import '../css/showroom.css';
 import { shouldApplyDarkDefault } from './theme';
 import { syncConsultationIslands } from './consultationForm';
 import { installHomePage, syncHomePage } from './homePage';

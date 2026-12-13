@@ -1,11 +1,37 @@
 import { hydrateModuleImages } from './homePage';
 
+// Native Page filters interactive media from stored HTML during rendering.
+function hydrateShowroom(): void {
+  const showroom = document.querySelector('.g7-showroom');
+  showroom?.querySelectorAll<HTMLElement>('[data-showroom-details]').forEach((placeholder) => {
+    const summary = placeholder.querySelector('summary');
+    if (!summary) return;
+    const details = document.createElement('details');
+    details.className = placeholder.dataset.showroomDetails ?? '';
+    details.append(...Array.from(placeholder.childNodes));
+    if (details.classList.contains('hw-video') && !details.querySelector('video')) {
+      const video = document.createElement('video');
+      video.controls = true;
+      video.playsInline = true;
+      video.preload = 'none';
+      video.width = 540;
+      video.height = 960;
+      video.src = '/media/raonslab-product/showroom-v06/review-ko.mp4';
+      video.poster = '/media/raonslab-product/showroom-v06/review-poster.webp';
+      video.setAttribute('aria-label', summary.textContent?.trim() || 'AI_HW');
+      summary.after(video);
+    }
+    placeholder.replaceWith(details);
+  });
+}
+
 /** Native Page 콘텐츠와 공식 레이아웃 확장으로 구성한 G7 홍보 화면의 공통 동작. */
 export function syncMarketingSite(): void {
   const active = Boolean(document.querySelector('.g7-site')) &&
     (location.pathname === '/' || /^\/page\/g7-(home|product|solutions|start|developers|support|business|ai-hw|mobile-stock|ai-gcs)\/?$/.test(location.pathname));
   document.body.classList.toggle('g7-marketing', active);
   if (active) {
+    hydrateShowroom();
     hydrateModuleImages();
     const heading = document.querySelector('.g7-site h1')?.textContent?.trim();
     if (heading && document.title !== `${heading} | G7`) document.title = `${heading} | G7`;
