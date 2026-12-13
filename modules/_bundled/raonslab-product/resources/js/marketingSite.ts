@@ -52,6 +52,25 @@ export function installMarketingSite(): void {
     if (menu) menu.hidden = true;
     if (restoreFocus) trigger?.focus();
   }
+  // The page router remounts native Page content on fragment navigation.
+  document.addEventListener('click', (event) => {
+    if (event.defaultPrevented || event.button !== 0 || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey) return;
+    const link = event.target instanceof Element ? event.target.closest<HTMLAnchorElement>('a[href]') : null;
+    if (!link || !link.closest('.g7-showroom, .g7-header') || link.hasAttribute('download') || (link.target && link.target !== '_self')) return;
+    const url = new URL(link.href);
+    if (!url.hash || url.origin !== location.origin || url.pathname !== location.pathname || url.search !== location.search) return;
+    const section = document.getElementById(url.hash.slice(1));
+    if (!section?.closest('.g7-showroom')) return;
+
+    event.preventDefault();
+    event.stopPropagation();
+    closeMenu();
+    if (location.hash !== url.hash) history.pushState(history.state, '', url.href);
+    section.scrollIntoView({ block: 'start', behavior: 'instant' });
+    if (!section.hasAttribute('tabindex')) section.tabIndex = -1;
+    section.focus({ preventScroll: true });
+  }, true);
+
   document.addEventListener('click', (event) => {
     const target = event.target;
     if (!(target instanceof Element)) return;
